@@ -1,86 +1,41 @@
-## ArtaBlockchain Team
+# ARTA BLOCKCHAIN LLC
 
-We are an independent research and engineering team building blockchain security tooling,
-open blockchain infrastructure, multi-agent AI systems, and applied Web3 R&D. Our work is
-organized along four lines:
+**Cybersecurity • Applied AI • Blockchain engineering**
 
-- **Arta Security Lab** — Blockchain Security & Threat Intelligence: scam-token detection across
-  Solana, BSC, Ethereum, Arbitrum, Base and TRON, an open Security API, a Telegram security
-  scanner, and a monitoring dashboard.
-- **Arta Blockchain** — Blockchain Infrastructure & Digital Assets: an open, modular
-  infrastructure project with network architecture, the ART20 token standard, smart contracts,
-  a developer SDK, and technical documentation.
-- **PTS Production** — Blockchain Restoration & Wallet Development: an independent blockchain
-  network and a community-led, evidence-based historical restoration of the BitShares PTS /
-  ProtoShares technology (2013–2014), rebuilt from original sources; infrastructure growth and
-  non-custodial wallet tooling in active development.
-- **Arta AI Lab** — Multi-Agent Systems & Intelligent Automation: a containerized team of
-  nine specialized AI agents for planning, research, analytics, content and communications,
-  with applied business automation and structured AI-agent training research.
+Armenia-based technology company developing security intelligence, AI-assisted workflows and blockchain infrastructure. Our primary focus is ARTA SECURITY HUB and applied multi-agent systems.
 
----
+## ARTA SECURITY HUB — flagship product
 
-### 🛡️ Arta Security Lab
+Security research, threat intelligence and tools for assessing on-chain risk.
 
-Blockchain security research, threat intelligence and user-protection tooling.
+- [ARTA SECURITY — web platform](https://security.artablockchain.in/) — public beta for security screening, risk signals and evidence review.
+- [Threat intelligence research](https://github.com/artablok/crypto-security-research) — research, data feeds and security API documentation.
+- [Security Bot](https://github.com/artablok/arta-security-bot) — Telegram security tooling.
+- [Security Dashboard](https://github.com/artablok/arta-security-dashboard) — legacy monitoring prototype.
 
-| Project | Description |
-|---|---|
-| [crypto-security-research](https://github.com/artablok/crypto-security-research) | Threat intelligence: scam-token databases (Solana feed updated daily), open Security API, automated research pipelines. |
-| [arta-security-bot](https://github.com/artablok/arta-security-bot) | Telegram token-security scanner: ownership, liquidity, holder concentration and honeypot signals with GoPlus cross-verification. |
-| [arta-security-dashboard](https://github.com/artablok/arta-security-dashboard) | Static security-monitoring dashboard for the Arta ecosystem. |
+## ARTA AI — research and development
 
-### ⛓️ Arta Blockchain
+Applied multi-agent systems for security analysis, research and intelligent workflows. The goal is measurable, evidence-based evaluation and human oversight.
 
-Open, modular blockchain infrastructure — architecture, standards and developer tooling.
+- [Arta AI Lab](https://github.com/artablok/arta-ai-lab) — research documentation and multi-agent architecture.
+- **Diamond AI** — research into structured agent training and assessment; under development.
 
-| Project | Description |
-|---|---|
-| [arta-core](https://github.com/artablok/arta-core) | Ecosystem overview, architecture and specifications. |
-| [arta-node](https://github.com/artablok/arta-node) | Core node architecture (in development). |
-| [arta-contracts](https://github.com/artablok/arta-contracts) | ART20 token standard and ecosystem token contracts (Solidity, CI). |
-| [arta-sdk](https://github.com/artablok/arta-sdk) | JavaScript SDK for reading chain state over JSON-RPC. |
-| [arta-docs](https://github.com/artablok/arta-docs) | Developer documentation and network parameters. |
-| [arta-improvement-proposals](https://github.com/artablok/arta-improvement-proposals) | Arta Improvement Proposals (AIP) — protocol standards and governance. |
-| [arta-whitepaper](https://github.com/artablok/arta-whitepaper) · [tinertia-whitepaper](https://github.com/artablok/tinertia-whitepaper) | Protocol and token whitepapers. |
-| [arta-assets](https://github.com/artablok/arta-assets) · [arta-site1](https://github.com/artablok/arta-site1) | Brand assets and the official website source. |
+## Wallet and blockchain infrastructure
 
-### 🏛️ PTS Production
+Complementary engineering projects maintained as separate development tracks.
 
-Blockchain Restoration & Wallet Development — an independent network and historical restoration of the ProtoShares/PTS technology.
+| Project | Focus |
+| --- | --- |
+| **PTS Wallet** | Non-custodial wallet technology and cryptographic compatibility; under development, subject to security review. |
+| [PTS Blockchain — historical restoration](https://github.com/artablok/pts-historical-restoration) | Evidence-based restoration of historical ProtoShares/BitShares PTS technology and independent network engineering. |
+| [Arta Quantum](https://github.com/artablok/arta-quantum) | Independent blockchain infrastructure and network research based on the Cosmos SDK. |
 
-| Project | Description |
-|---|---|
-| [pts-historical-restoration](https://github.com/artablok/pts-historical-restoration) | Forensic restoration of BitShares PTS: provenance chain, reproduced 2014-era toolchain, verified genesis, full evidence trail. |
-| [pts-production](https://github.com/artablok/pts-production) | Independent open-source continuation of the PTS technology — from-source restoration of the v2.0.1 client with historical genesis balances preserved 1:1. Bootstrap-stage network; status disclosed transparently. |
-| PTS Wallet (mobile) | Non-custodial multi-asset mobile wallet with native PTS Production support — in active development (Flutter/Dart). |
+## Collaboration
 
-- Explorer: [explorer.ptscrypto.com](https://explorer.ptscrypto.com)
-- `pts-wallet-core` — independent wallet core for the PTS restoration (signing, serialization,
-  historical claim mechanism). Private repository; under active development.
-
-### 🤖 Arta AI Lab
-
-Multi-Agent Systems & Intelligent Automation.
-
-| Project | Description |
-|---|---|
-| [arta-ai-lab](https://github.com/artablok/arta-ai-lab) | Multi-agent AI system: nine specialized agents on a containerized infrastructure (15 Docker containers), Arta Business Lab for business research and workflow automation, and Diamond AI — research in structured AI-agent training and assessment. |
-
----
-
-### 🔗 Contact & Links
+Open to technical partnerships, research collaboration, pilot projects, accelerators, grants and investment discussions.
 
 - Website: [artablockchain.in](https://artablockchain.in/)
-- Security: [artablockchain.in/security.html](https://artablockchain.in/security.html)
+- Security platform: [security.artablockchain.in](https://security.artablockchain.in/)
 - Email: [support@artablockchain.in](mailto:support@artablockchain.in)
-- Telegram: [@ArtaBlockchain20](https://t.me/ArtaBlockchain20) · [@ARTA_TINERTIA](https://t.me/ARTA_TINERTIA)
 
-We are open to technical collaboration, security research partnerships, strategic
-investment, startup accelerator programs, grant opportunities, and pilot projects with
-industry partners. For inquiries, contact us by email.
-
----
-
-*All projects are provided as-is, without warranty of any kind. Infrastructure status —
-including decentralization progress — is disclosed transparently in each repository.*
+Product status is described conservatively; research and beta software do not constitute an independent security certification or a guarantee of protection.
